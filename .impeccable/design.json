@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 2,
+  "name": "AudricTracker",
+  "platform": "android",
+  "mode": "operate",
+  "direction": "Almanak Elevasi Harian",
+  "seed": "seed:75620466454c8641",
+  "sources": [
+    "lib/core/theme/app_theme.dart",
+    "lib/features/dashboard/dashboard_screen.dart",
+    "lib/features/dashboard/widgets/intraday_horizon_chart.dart"
+  ]
+}
